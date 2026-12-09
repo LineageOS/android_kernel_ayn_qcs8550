@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a3319bd2_94c0ac3a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-12-09T22:37:59Z",
+      "side": 1,
+      "message": "Would these backports be good to move to the common kernel? Could other devices benefit?",
+      "revId": "5e1976237f54da73f4710acbe25c82333afc927d",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
